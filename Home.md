@@ -1,1 +1,1 @@
-ThoughtWare : suite of graphical logic tools.
+ThoughtWare : Q-Logic
